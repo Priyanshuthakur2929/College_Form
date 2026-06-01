@@ -1,1 +1,14 @@
+function formvalidation(username, email, password){
 
+if (username==""){
+return " username cannot be empty";
+}
+emailpattern = \^[a-zA-Z0-9.%+-]+@[a-zA-Z0-9]+\.[a-zA-Z]{2,}$/;
+if(!emailpattern.test(email)){
+return " Invalid emailpattern";
+}
+if(password<8){
+return " Password should be more than 8 characters";
+}
+return " Form submitted successfully";
+}
